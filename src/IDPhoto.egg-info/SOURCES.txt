@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+src/IDPhoto.egg-info/PKG-INFO
+src/IDPhoto.egg-info/SOURCES.txt
+src/IDPhoto.egg-info/dependency_links.txt
+src/IDPhoto.egg-info/entry_points.txt
+src/IDPhoto.egg-info/requires.txt
+src/IDPhoto.egg-info/top_level.txt
+src/idphoto/__init__.py
+src/idphoto/__main__.py
+src/idphoto/app.py
+src/idphoto/bg_colors.py
+src/idphoto/cli.py
+src/idphoto/core.py
+src/idphoto/diagnostics.py
+src/idphoto/sizes.py

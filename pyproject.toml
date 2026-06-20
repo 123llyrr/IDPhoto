@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "IDPhoto"
+version = "0.1.0"
+description = "A local desktop tool for ID photo creation with AI background removal."
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0",
+    "rembg>=2.0.50",
+    "onnxruntime>=1.16",
+    "opencv-python-headless>=4.8",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.6",
+]
+
+[project.scripts]
+idphoto = "idphoto.cli:main"
+
+[project.gui-scripts]
+idphoto-gui = "idphoto.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: IDPhoto
+Version: 0.1.0
+Summary: A local desktop tool for ID photo creation with AI background removal.
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: Pillow>=10.0
+Requires-Dist: rembg>=2.0.50
+Requires-Dist: onnxruntime>=1.16
+Requires-Dist: opencv-python-headless>=4.8
+Requires-Dist: numpy>=1.24
+Provides-Extra: build
+Requires-Dist: pyinstaller>=6.6; extra == "build"
+Dynamic: license-file

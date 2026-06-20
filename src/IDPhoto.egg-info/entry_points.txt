@@ -1,0 +1,5 @@
+[console_scripts]
+idphoto = idphoto.cli:main
+
+[gui_scripts]
+idphoto-gui = idphoto.app:main
